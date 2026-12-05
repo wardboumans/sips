@@ -2,7 +2,7 @@
   "channel": "Sips - Live!",
   "channel_id": "UCJW9YScngZyevv40qOS5QYQ",
   "channel_url": "https://www.youtube.com/channel/UCJW9YScngZyevv40qOS5QYQ",
-  "updated_at": "2026-12-04T06:00:27+00:00",
+  "updated_at": "2026-12-05T14:25:46+00:00",
   "playlist_count": 553,
   "playlists": [
     {
@@ -10,15 +10,15 @@
       "title": "Rayman Legends Retold",
       "url": "https://www.youtube.com/playlist?list=PLVnAXDHGgxBo",
       "modified_date": "20261204",
-      "view_count": 0,
+      "view_count": 1,
       "video_count": 1,
       "videos": [
         {
           "id": "DvP5Ltqi_wY",
           "title": "Sips becomes obsessed with Rayman Legends Retold! #ad",
           "duration": 7290,
-          "view_count": 1900,
-          "upload_date": "20261203"
+          "view_count": 7000,
+          "upload_date": "20261205"
         }
       ]
     },
@@ -27,15 +27,15 @@
       "title": "Luma Island",
       "url": "https://www.youtube.com/playlist?list=PLcpEZgRC1IyU",
       "modified_date": "20261204",
-      "view_count": 0,
+      "view_count": 3,
       "video_count": 1,
       "videos": [
         {
           "id": "qqmgLu8irb4",
           "title": "Sips checks out Luma Island! #ad",
           "duration": 7794,
-          "view_count": 3300,
-          "upload_date": "20261203"
+          "view_count": 7600,
+          "upload_date": "20261205"
         }
       ]
     },
@@ -43,8 +43,8 @@
       "id": "PLCIJzQ-T-J2g",
       "title": "Berry Bury Berry",
       "url": "https://www.youtube.com/playlist?list=PLCIJzQ-T-J2g",
-      "modified_date": "20261201",
-      "view_count": 20,
+      "modified_date": "20261202",
+      "view_count": 23,
       "video_count": 2,
       "videos": [
         {
@@ -52,14 +52,14 @@
           "title": "Laundering Jeff Bezos' Money in Shred a Billion & Finally Checking out Berry Bury Berry!",
           "duration": 19321,
           "view_count": 31000,
-          "upload_date": "20261126"
+          "upload_date": "20261127"
         },
         {
           "id": "JG0l8pqNT_k",
           "title": "Sips completes Berry Bury Berry!",
           "duration": 19040,
           "view_count": 20000,
-          "upload_date": "20261127"
+          "upload_date": "20261128"
         }
       ]
     },
@@ -68,7 +68,7 @@
       "title": "Oblivion Remastered",
       "url": "https://www.youtube.com/playlist?list=PLUyoz7FihlNg",
       "modified_date": "20261119",
-      "view_count": 128,
+      "view_count": 138,
       "video_count": 1,
       "videos": [
         {
@@ -76,7 +76,7 @@
           "title": "Sips plays Oblivion Remastered!",
           "duration": 21193,
           "view_count": 66000,
-          "upload_date": "20261120"
+          "upload_date": "20261122"
         }
       ]
     },
@@ -84,8 +84,8 @@
       "id": "PLNsvyhdMzrEw",
       "title": "WoW Forever",
       "url": "https://www.youtube.com/playlist?list=PLNsvyhdMzrEw",
-      "modified_date": "20261203",
-      "view_count": 333,
+      "modified_date": "20261204",
+      "view_count": 393,
       "video_count": 4,
       "videos": [
         {
@@ -93,28 +93,28 @@
           "title": "Leveling My Priest While Sick IRL - WoW Forever",
           "duration": 3411,
           "view_count": 12000,
-          "upload_date": "20261113"
+          "upload_date": "20261115"
         },
         {
           "id": "q2j_HwV1J7g",
           "title": "I'll never get addicted to WoW Forever 🤡",
           "duration": 10782,
           "view_count": 20000,
-          "upload_date": "20261113"
+          "upload_date": "20261115"
         },
         {
           "id": "yihVCcFeaeI",
           "title": "A Chill WoW Forever Stream with Sips!",
           "duration": 21940,
-          "view_count": 14000,
-          "upload_date": "20261201"
+          "view_count": 15000,
+          "upload_date": "20261202"
         },
         {
           "id": "dYMEqdUJrjU",
           "title": "This is my final WoW Forever stream... for now",
           "duration": 28018,
-          "view_count": 11000,
-          "upload_date": "20261202"
+          "view_count": 12000,
+          "upload_date": "20261203"
         }
       ]
     },
