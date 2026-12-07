@@ -2,7 +2,7 @@
   "channel": "Sips - Live!",
   "channel_id": "UCJW9YScngZyevv40qOS5QYQ",
   "channel_url": "https://www.youtube.com/channel/UCJW9YScngZyevv40qOS5QYQ",
-  "updated_at": "2026-12-06T14:28:36+00:00",
+  "updated_at": "2026-12-07T17:03:35+00:00",
   "playlist_count": 553,
   "playlists": [
     {
@@ -10,14 +10,14 @@
       "title": "Rayman Legends Retold",
       "url": "https://www.youtube.com/playlist?list=PLVnAXDHGgxBo",
       "modified_date": "20261205",
-      "view_count": 4,
+      "view_count": 5,
       "video_count": 1,
       "videos": [
         {
           "id": "DvP5Ltqi_wY",
           "title": "Sips becomes obsessed with Rayman Legends Retold! #ad",
           "duration": 7290,
-          "view_count": 8600,
+          "view_count": 9500,
           "upload_date": "20261205"
         }
       ]
@@ -27,14 +27,14 @@
       "title": "Luma Island",
       "url": "https://www.youtube.com/playlist?list=PLcpEZgRC1IyU",
       "modified_date": "20261205",
-      "view_count": 9,
+      "view_count": 10,
       "video_count": 1,
       "videos": [
         {
           "id": "qqmgLu8irb4",
           "title": "Sips checks out Luma Island! #ad",
           "duration": 7794,
-          "view_count": 9000,
+          "view_count": 10000,
           "upload_date": "20261205"
         }
       ]
@@ -44,7 +44,7 @@
       "title": "Berry Bury Berry",
       "url": "https://www.youtube.com/playlist?list=PLCIJzQ-T-J2g",
       "modified_date": "20261202",
-      "view_count": 29,
+      "view_count": 39,
       "video_count": 2,
       "videos": [
         {
@@ -68,7 +68,7 @@
       "title": "Oblivion Remastered",
       "url": "https://www.youtube.com/playlist?list=PLUyoz7FihlNg",
       "modified_date": "20261119",
-      "view_count": 148,
+      "view_count": 149,
       "video_count": 1,
       "videos": [
         {
@@ -76,7 +76,7 @@
           "title": "Sips plays Oblivion Remastered!",
           "duration": 21193,
           "view_count": 67000,
-          "upload_date": "20261123"
+          "upload_date": "20261124"
         }
       ]
     },
@@ -85,7 +85,7 @@
       "title": "WoW Forever",
       "url": "https://www.youtube.com/playlist?list=PLNsvyhdMzrEw",
       "modified_date": "20261204",
-      "view_count": 420,
+      "view_count": 435,
       "video_count": 4,
       "videos": [
         {
@@ -93,14 +93,14 @@
           "title": "Leveling My Priest While Sick IRL - WoW Forever",
           "duration": 3411,
           "view_count": 12000,
-          "upload_date": "20261116"
+          "upload_date": "20261117"
         },
         {
           "id": "q2j_HwV1J7g",
           "title": "I'll never get addicted to WoW Forever 🤡",
           "duration": 10782,
           "view_count": 20000,
-          "upload_date": "20261116"
+          "upload_date": "20261117"
         },
         {
           "id": "yihVCcFeaeI",
@@ -113,7 +113,7 @@
           "id": "dYMEqdUJrjU",
           "title": "This is my final WoW Forever stream... for now",
           "duration": 28018,
-          "view_count": 12000,
+          "view_count": 13000,
           "upload_date": "20261203"
         }
       ]
