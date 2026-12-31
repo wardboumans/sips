@@ -2,7 +2,7 @@
   "channel": "Sips - Live!",
   "channel_id": "UCJW9YScngZyevv40qOS5QYQ",
   "channel_url": "https://www.youtube.com/channel/UCJW9YScngZyevv40qOS5QYQ",
-  "updated_at": "2026-12-30T12:53:46+00:00",
+  "updated_at": "2026-12-31T13:10:27+00:00",
   "playlist_count": 553,
   "playlists": [
     {
@@ -10,7 +10,7 @@
       "title": "Rayman Legends Retold",
       "url": "https://www.youtube.com/playlist?list=PLVnAXDHGgxBo",
       "modified_date": "20261203",
-      "view_count": 26,
+      "view_count": 27,
       "video_count": 1,
       "videos": [
         {
@@ -18,7 +18,7 @@
           "title": "Sips becomes obsessed with Rayman Legends Retold! #ad",
           "duration": 7290,
           "view_count": 12000,
-          "upload_date": "20261210"
+          "upload_date": "20261211"
         }
       ]
     },
@@ -35,7 +35,7 @@
           "title": "Sips checks out Luma Island! #ad",
           "duration": 7794,
           "view_count": 13000,
-          "upload_date": "20261210"
+          "upload_date": "20261211"
         }
       ]
     },
@@ -44,7 +44,7 @@
       "title": "Berry Bury Berry",
       "url": "https://www.youtube.com/playlist?list=PLCIJzQ-T-J2g",
       "modified_date": "20261130",
-      "view_count": 102,
+      "view_count": 105,
       "video_count": 2,
       "videos": [
         {
@@ -68,7 +68,7 @@
       "title": "Oblivion Remastered",
       "url": "https://www.youtube.com/playlist?list=PLUyoz7FihlNg",
       "modified_date": "20261119",
-      "view_count": 203,
+      "view_count": 206,
       "video_count": 1,
       "videos": [
         {
@@ -85,7 +85,7 @@
       "title": "WoW Forever",
       "url": "https://www.youtube.com/playlist?list=PLNsvyhdMzrEw",
       "modified_date": "20261202",
-      "view_count": 677,
+      "view_count": 682,
       "video_count": 4,
       "videos": [
         {
@@ -107,14 +107,14 @@
           "title": "A Chill WoW Forever Stream with Sips!",
           "duration": 21940,
           "view_count": 16000,
-          "upload_date": "20261203"
+          "upload_date": "20261201"
         },
         {
           "id": "dYMEqdUJrjU",
           "title": "This is my final WoW Forever stream... for now",
           "duration": 28018,
           "view_count": 14000,
-          "upload_date": "20261203"
+          "upload_date": "20261204"
         }
       ]
     },
